@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Inserir Nova Franquia</title>
+
+<style>
+
+    body {
+        font-family: Arial, sans-serif;
+        background-color: #F5A8B2;
+        color: #1D953E;
+        margin: 0;
+        padding: 0;
+    }
+
+    h1 {
+        text-align: center;
+        margin-top: 40px;
+        font-size: 40px;
+        font-weight: bold;
+    }
+
+    .form-container {
+        background: white;
+        width: 50%;
+        margin: 40px auto;
+        padding: 30px;
+        border-radius: 15px;
+        box-shadow: 0px 0px 15px rgba(0,0,0,0.15);
+        color: #1D953E;
+        font-size: 20px;
+    }
+
+    label {
+        display: block;
+        margin-top: 15px;
+        font-weight: bold;
+    }
+
+    input[type="text"] {
+        width: 90%;
+        padding: 10px;
+        font-size: 18px;
+        margin-top: 5px;
+        border-radius: 8px;
+        border: 2px solid #1D953E;
+        outline: none;
+    }
+
+    input:focus {
+        border-color: #15702b;
+    }
+
+    .btn-enviar {
+        margin-top: 25px;
+        width: 50%;
+        padding: 15px;
+        font-size: 22px;
+        background-color: #1D953E;
+        border: none;
+        border-radius: 10px;
+        cursor: pointer;
+        color: #F5A8B2;
+        font-weight: bold;
+        display: block;
+        margin-left: auto;
+        margin-right: auto;
+        transition: 0.2s;
+    }
+
+    .btn-enviar:hover {
+        background-color: #177a33;
+        transform: scale(1.03);
+    }
+
+</style>
+
+</head>
+<body>
+
+    <h1>Inserir Nova Franquia</h1>
+
+    <div class="form-container">
+        <form action="ProcessaFranquia" method="post">
+
+            <label>Nome:</label>
+            <input type="text" name="nome" required>
+
+            <label>Cidade:</label>
+            <input type="text" name="cidade" required>
+
+            <label>Estado:</label>
+            <input type="text" name="estado" required>
+
+            <label>Pais:</label>
+            <input type="text" name="pais" required>
+
+           
+            <button type="submit" class="btn-enviar">Inserir</button>
+
+        </form>
+    </div>
+
+</body>
+</html>

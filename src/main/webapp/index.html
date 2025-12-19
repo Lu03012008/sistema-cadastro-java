@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>CINEMALU</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color:#F5A8B2;
+            text-align: center;
+            padding: 50px;
+        }
+
+        h1 {
+            color: #1D953E;
+            margin-bottom: 40px;
+        }
+
+        .btn {
+            display: block; /* um embaixo do outro */
+            width: 250px;
+            margin: 15px auto;
+            padding: 12px;
+            border: none;
+            border-radius: 8px;
+            font-size: 16px;
+            color: white;
+            background-color: #1D953E;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+    </style>
+</head>
+<body>
+
+    <h1>Sistema para Loja</h1>
+    
+     <label>Email:</label> <input type="email" name="email"   required> <BR>
+     <label>Senha:</label> <input type="password" name="senha"  required> <BR>
+     
+  
+  <button class="btn paginaadm" onclick="window.location.href= 'http://localhost:8080/clienteDAO1/PaginaADM.html'">
+  Pagina ADM
+  </button>
+  
+  <button class= "btn  inserircliente" onclick="window.location.href= 'http://localhost:8080/clienteDAO1/inserirCliente.html'">
+  Cadastre-se
+  </button>
+
+
+</body>
+</html>

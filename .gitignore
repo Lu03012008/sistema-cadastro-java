@@ -1,0 +1,18 @@
+# Arquivos compilados do Java
+*.class
+
+# Eclipse
+.project
+.classpath
+.settings/
+
+# Pastas de build
+/build/
+/bin/
+/target/
+
+# Servidores locais (Tomcat)
+Servers/
+
+# Sistema operacional
+.DS_Store

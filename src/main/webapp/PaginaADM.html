@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Página ADM</title>
+
+<style>
+    body {
+        font-family: Ravenscroft;
+        background-color:#F5A8B2;
+        color: #1D953E;
+        text-align: center;
+        font-size: 30px;
+    }
+
+    .container-botoes {
+        margin-top: 250px;
+        display: flex;
+        justify-content: center;
+        gap: 150px; /* distância entre os botões */
+    }
+
+    .botao {
+        background-color:#1D953E;
+        color: #F5A8B2;
+        font-family: Ravenscroft;
+        font-size: 40px;
+        border: none;
+        border-radius: 10px;
+        cursor: pointer;
+
+        /* deixa o texto centralizado vertical e horizontalmente */
+        display: flex;
+        justify-content: center;
+        align-items: center;
+
+        /* tamanho do botão */
+        width: 250px;
+        height: 300px;
+
+        font-weight: bold;
+    }
+
+    .botao:hover {
+        background-color:#177a33;
+    }
+</style>
+
+</head>
+<body>
+
+    <h1>Bem-vindo à página do administrador:</h1>
+
+    <div class="container-botoes">
+        <form action="ProcessaCliente" method="get">
+            <button type="submit" class="botao">Listar Clientes</button>
+        </form>
+
+        <form action="ProcessaProduto" method="get">
+            <button type="submit" class="botao">Listar Produtos</button>
+        </form>
+        
+        <form action="ProcessaFuncionario" method="get">
+            <button type="submit" class="botao">Listar Funcionarios</button>
+        </form>
+        
+        <form action="ProcessaFranquia" method="get">
+            <button type="submit" class="botao">Listar Franquias</button>
+        </form>
+        
+        <form action="ProcessaFilme" method="get">
+            <button type="submit" class="botao">Listar Filmes</button>
+        </form>
+    </div>
+
+</body>
+</html>
